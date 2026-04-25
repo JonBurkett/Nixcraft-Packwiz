@@ -1,0 +1,13 @@
+name = "EaseonSS - DeepRefill"
+filename = "easeon.ss.deeprefill.teron.fabric-26.1.0.0+mc26.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/jTNZiDks/versions/vs3JKFpO/easeon.ss.deeprefill.teron.fabric-26.1.0.0%2Bmc26.1.jar"
+hash-format = "sha512"
+hash = "b35f284f54578b400dc1ae7a988623d2980c97c730168a270fe735b19b8922cf216668c5e093ef2494404ef31668a96e87c570a982b7cf4357729fcdd930bda7"
+
+[update]
+[update.modrinth]
+mod-id = "jTNZiDks"
+version = "vs3JKFpO"

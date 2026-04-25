@@ -1,0 +1,30 @@
+{
+    "ignored_files": [
+        "session.lock",
+        "fake_player.gca.json",
+        "ledger.sqlite",
+        "**.dat_old",
+        "DistantHorizons.sqlite",
+        "DistantHorizons.sqlite-shm",
+        "DistantHorizons.sqlite-wal"
+    ],
+    "blob_path": "blob",
+    "independent_blobs": false,
+    "backup_interval": 10800,
+    "backup_before_restore": true,
+    "mirror_mode": false,
+    "mirror_from": null,
+    "language": "en_us",
+    "prune": {
+        "enabled": true,
+        "keep_policy": {
+            "1d": "1h",
+            "1w": "6h",
+            "1M": "1d",
+            "1y": "1w",
+            "2y": "1M"
+        },
+        "keep_temporary": "2d"
+    },
+    "cloud_backup_token": null
+}

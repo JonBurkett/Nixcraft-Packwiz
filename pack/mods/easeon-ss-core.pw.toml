@@ -1,0 +1,13 @@
+name = "EaseonSS - Core"
+filename = "easeon.ss.core.teron.fabric-26.1.30.0+mc26.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/bUCIzqY5/versions/kCjZoyv4/easeon.ss.core.teron.fabric-26.1.30.0%2Bmc26.1.jar"
+hash-format = "sha512"
+hash = "48eccb1f2d98e69cc6053f58f7de59fbe6793c1f7fe95b92e46a30dae1c0deb77605d2da91de8ede323b5d40fa1577a786c184e27da05dc2ed8e5c84da97a00e"
+
+[update]
+[update.modrinth]
+mod-id = "bUCIzqY5"
+version = "kCjZoyv4"

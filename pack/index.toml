@@ -1,0 +1,76 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "6b306404c910f6910bb704132f724f62bb78594e281755b8d3125fe14bce349b"
+metafile = true
+
+[[files]]
+file = "mods/carpet-extra-extras.pw.toml"
+hash = "f340e15ec29dd8124ade0fe973c7d884f9c5eab35388bf531c19fc9061916b75"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "02828b2aa206fef8d3ab65097624e14712878bed28eff738e4c9a6f311ac5d91"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "6f68058bdb8e42b85aad770ff6b2604a60057f982ee001d3f286ec7e5d5de505"
+metafile = true
+
+[[files]]
+file = "mods/easeon-ss-core.pw.toml"
+hash = "00c2fb92b264fc159853fd42a46f7406bfa7bc3fbd3461fe4ca24351f63cbf42"
+metafile = true
+
+[[files]]
+file = "mods/easeon-ss-deeprefill.pw.toml"
+hash = "87fb0e33980e6875d15153e01c8303d0a22650e9c1d6af480e1e8c10ecb4ed56"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "1b7dddabe21e51ddc2a0f1a304523089c4aa80dfe03d1921fdb6847a9a7f1065"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "337d97b990f76c91584b12600651ae7bd47a0824e45070b3d9330b0922149fc0"
+metafile = true
+
+[[files]]
+file = "mods/fabricproxy-lite.pw.toml"
+hash = "bb3966260841112fc0fc3ce954531e39455b4918b6846c8f58ea7161605cb157"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "ceed226223967ea3e7017aad327a069250c289c834766e1a3cd27c8d0ad52de1"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "645be5d20d755e83c986014b768abbf473d3bf31da5dcd197af63c8b200cc141"
+metafile = true
+
+[[files]]
+file = "mods/servux.pw.toml"
+hash = "a558d3ea920a8ca05dee8f0c2fd08e02ba850c9c9c9062f3c2090b68a0c49d3a"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "04185c12844c8da7eb28121a0a6f43ad077751de120eca5fa2a2ab93b8e7a2d3"
+metafile = true
+
+[[files]]
+file = "mods/syncmatica.pw.toml"
+hash = "4068012f236c56e62f4de24e17c922048d2a5d44444c6d848d20990af44511ec"
+metafile = true

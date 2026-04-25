@@ -1,0 +1,18 @@
+Chunky
+FabricProxy-Lite
+ScalableLux
+c2me
+carpet-extra-extra
+deeprefill
+disablemobgriefing # not found
+distant-horizons
+easeon.ss.core
+fabric-api
+fabric-carpet
+fabric-language-kotlin
+ferritecore
+lithium
+servux
+syncmatica
+voicechat
+x-backup # not updated

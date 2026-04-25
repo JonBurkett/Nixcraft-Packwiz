@@ -1,0 +1,13 @@
+name = "Nixcraft"
+author = "Krebz"
+version = "26.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "950f8dff68fa606a689a0602172d4cb5d51949dccaecebbb916a210f647a890a"
+
+[versions]
+fabric = "0.19.2"
+minecraft = "26.1.2"
